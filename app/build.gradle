@@ -12,10 +12,9 @@ android {
         // نسخة التجربة: إعلانات Google التجريبية. ما تضغطش على إعلاناتك الحقيقية
         debug {
             applicationIdSuffix '.test'
-            manifestPlaceholders = [admobApp: 'ca-app-pub-3940256099942544~3347511713']
-            resValue 'string', 'banner_id', 'ca-app-pub-3940256099942544/9214589741'
-            resValue 'string', 'inter_id', 'ca-app-pub-3940256099942544/1033173712'
-        }
+                        manifestPlaceholders = [admobApp: 'ca-app-pub-3537470516137338~7030667844']
+            resValue 'string', 'banner_id', 'ca-app-pub-3537470516137338/9110036276'
+            resValue 'string', 'inter_id', 'ca-app-pub-3537470516137338/6867016312'
         // نسخة المتجر: الأكواد الحقيقية
         release {
             signingConfig signingConfigs.release
